@@ -1,5 +1,11 @@
 #!/bin/env python
 
+"""Rearrange AHI Rayleigh table files into the GeoIPS line format.
+
+This module reads AHI Himawari-8 Rayleigh data for configured channels and
+writes one data row per line to corresponding ``*_GeoIPS.dat`` files.
+"""
+
 # # # This source code is subject to the license referenced at
 # # # https://github.com/NRLMMD-GEOIPS.
 

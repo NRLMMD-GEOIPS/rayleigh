@@ -10,7 +10,6 @@ rst-substitutions=version
 statistics=True
 per-file-ignores =
   /*/interfaces/__init__.py:F401
-  dat/*/rearrange.py:D100
   # Test suites ported from xarray: keep them close to upstream rather than
   # adding docstrings to every test class/method or rewrapping long lines.
   tests/unit_tests/utils/types/*_FROM_XARRAY.py:D,E501,E701

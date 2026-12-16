@@ -1,5 +1,11 @@
 #!/bin/env python
 
+"""Rearrange AMI Rayleigh table files into the GeoIPS line format.
+
+This module reads AMI Geo-Kompsat-2A Rayleigh data for configured channels and
+writes one data row per line to corresponding ``*_GeoIPS.dat`` files.
+"""
+
 # # # This source code is subject to the license referenced at
 # # # https://github.com/NRLMMD-GEOIPS.
 
