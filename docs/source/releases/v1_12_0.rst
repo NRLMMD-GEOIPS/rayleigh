@@ -61,7 +61,7 @@ Update to standard installation
   new: rayleigh/_version.py
   new: rayleigh/__init__.py
   removed: VERSION
-  
+
 Documentation Updates
 =====================
 

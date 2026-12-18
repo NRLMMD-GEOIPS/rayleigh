@@ -1,5 +1,11 @@
 #!/bin/env python
 
+"""Rearrange ABI Rayleigh table files into the GeoIPS line format.
+
+This module reads ABI GOES-R Rayleigh data for configured channels and writes
+one data row per line to corresponding ``*_GeoIPS.dat`` files.
+"""
+
 # # # This source code is subject to the license referenced at
 # # # https://github.com/NRLMMD-GEOIPS.
 

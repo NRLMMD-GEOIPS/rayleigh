@@ -1,5 +1,11 @@
 #!/bin/env python
 
+"""Rearrange FCI Rayleigh table files into the GeoIPS line format.
+
+This module reads FCI MTG-I Rayleigh data for configured channels and writes
+one data row per line to corresponding ``*_GeoIPS.dat`` files.
+"""
+
 # # # This source code is subject to the license referenced at
 # # # https://github.com/NRLMMD-GEOIPS.
 

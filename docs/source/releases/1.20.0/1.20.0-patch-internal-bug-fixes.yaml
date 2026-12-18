@@ -1,0 +1,32 @@
+bug fix:
+- title: 'Change src/makefile f2py line from question mark to caret.'
+  description: |
+    This appears to be the only functional update, otherwise standard formatting/sync updates.
+  files:
+    deleted:
+    - ''
+    moved:
+    - 'src/utils/makefile'
+    added:
+    - ''
+    modified:
+    - ''
+  date:
+    start: 2026-09-18
+    finish: 2026-09-19
+testing:
+- title: 'Add integration test script that just runs build docs and linting.'
+  description: |
+    Doesn't really do much, but replace test_all.sh
+  files:
+    deleted:
+    - ''
+    moved:
+    - 'src/utils/makefile'
+    added:
+    - ''
+    modified:
+    - ''
+  date:
+    start: 2026-09-18
+    finish: 2026-09-19
